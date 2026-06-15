@@ -50,27 +50,6 @@ IEEE-Regression-Models/
 │── IEEE (1).ipynb
 │── README.md
 ```
-
-## How to Run
-
-1. Clone the repository:
-
-```bash
-git clone https://github.com/hosamelbosily/IEEE-Regression-Models.git
-```
-
-2. Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
-3. Open the notebook:
-
-```bash
-jupyter notebook
-```
-
 ## Author
 
 **Hosam Elbosily**
